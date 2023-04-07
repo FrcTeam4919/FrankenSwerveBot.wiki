@@ -1,3 +1,8 @@
+# Issues
+* No encoder for drive wheels **Required for WPILIB API**
+* PG Encoder is low resolution *Optional* may work at this resolution
+* PG Encoder is not absolute *Optional* absolute encoders do not require orientating wheels when placing robot on field
+
 # Data/Variables Needed
 ## Robot Odometery
 * SwerveModule.java:23 kAngleEncoderResolution // 7 PPR for PG
