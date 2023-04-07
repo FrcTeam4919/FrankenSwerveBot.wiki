@@ -1,8 +1,8 @@
 # Issues
-* No encoder for drive wheels **Required for WPILIB API**
-* PG Encoder is low resolution *Optional* may work at this resolution
-* PG Encoder is not absolute *Optional* absolute encoders do not require orientating wheels when placing robot on field
-* ADIS16448_IMU is used in example as a gyro is required *Note* code change needed to use a different gyro
+* **Required** An encoder for drive wheels is necessary for WPILIB AP
+* *Optional* PG Encoder is low resolution, may work at this resolution
+* *Optional* PG Encoder is not absolute absolute encoders do not require orientating wheels when placing robot on field
+* *Note* ADIS16448_IMU is used in example as a gyro is required code change needed to use a different gyro
 
 # Data/Variables Needed
 ## Robot Odometery
