@@ -42,9 +42,11 @@ https://www.chiefdelphi.com/t/paper-4-wheel-independent-drive-independent-steeri
 # Posts
 https://www.chiefdelphi.com/t/andymark-swerve-steer-modules/396145
 
-# Controls
+# Controls Mapping I/O
 
 See wiki for the CAN Mapping: https://github.com/FrcTeam4919/Frankenbot2022/wiki
+
+Need to verify
 
 DriveTrain.java 25-30
 * driveMotorChannel CAN output for the drive motor. SPARKMAX
