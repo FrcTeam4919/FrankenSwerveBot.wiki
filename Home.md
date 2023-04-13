@@ -4,6 +4,11 @@
 * *Optional* PG Encoder is not absolute absolute encoders do not require orientating wheels when placing robot on field
 * *Note* ADIS16448_IMU is used in example as a gyro is required code change needed to use a different gyro
 
+# Documentation
+Documentation: https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/index.html
+API documentation: https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/math/kinematics/package-summary.html
+
+
 # Data/Variables Needed
 ## Robot Odometery
 * SwerveModule.java:23 kAngleEncoderResolution // 7 PPR for PG
